@@ -1,0 +1,14 @@
+langchain
+langgraph
+streamlit
+
+python-dotenv
+
+langchain-google-genai
+langchain-groq
+langchain-ollama
+
+langchain-community
+langchain-tavily
+
+tavily-python
